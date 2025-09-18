@@ -1,0 +1,51 @@
+{
+    "editor.minimap.enabled": false,
+    "latex-workshop.intellisense.citation.backend": "biblatex",
+    "editor.fontSize": 13,
+    "editor.wordWrap": "on",
+    "latex-workshop.bibtex-format.sort.enabled": true,
+    "latex-workshop.intellisense.citation.filterText": [
+        "title",
+        "other fields"
+    ],
+    "latex-workshop.latex.outDir": "%DIR%/~build",
+    "latex-workshop.latex.autoBuild.run": "onFileChange",
+    "latex-workshop.latex.autoBuild.interval": 1000,
+    "latex-workshop.bibtex-format.surround": "Quotation marks",
+    "editor.lineHeight": 1.8,
+    "latex-workshop.formatting.latex": "tex-fmt",
+    "latex-workshop.intellisense.citation.format": [
+        "author",
+        "title",
+        "journal",
+        "publisher",
+        "booktitle",
+        "year",
+        "urldate"
+    ],
+    "latex-workshop.formatting.tex-fmt.args": [
+        "tex-fmt file.tex"
+    ],
+    "latex-workshop.view.pdf.color.dark.backgroundColor": "#000000",
+    "breadcrumbs.enabled": false,
+    "terminal.integrated.commandsToSkipShell": [
+        "matlab.interrupt"
+    ],
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "github.copilot.enable": {
+        "*": true,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false
+    },
+    "git.autofetch": true,
+    "jupyter.askForKernelRestart": false,
+    "notebook.lineNumbers": "on",
+    "window.newWindowProfile": "Default",
+    "latex-workshop.view.pdf.color.dark.pageColorsBackground": "#000000",
+    "latex-workshop.view.pdf.color.light.backgroundColor": "#000000",
+    "latex-workshop.view.pdf.color.light.pageColorsBackground": "#000000",
+    "workbench.iconTheme": "zarp-icons",
+    "explorer.confirmDelete": false,
+    "workbench.colorTheme": "Aura Dark"
+}
